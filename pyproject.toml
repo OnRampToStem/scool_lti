@@ -5,11 +5,11 @@ description = "Student Centered Open Online Learning (SCOOL) LTI Integration"
 readme = "README.md"
 requires-python = "==3.15.*"
 dependencies = [
-    "async-lru>=2.4.0",
+    "async-lru>=2.5.0",
     "asyncpg>=0.32.0",
     "authstar>=1.2.1",
     "bcrypt>=5.1.0",
-    "fastapi>=0.166.0",
+    "fastapi>=0.168.1",
     "httptools>=0.9.0",
     "httpx2>=2.18.1",
     "joserfc>=1.8.0",
@@ -19,7 +19,7 @@ dependencies = [
     "shortuuid>=1.0.13",
     "SQLAlchemy[asyncio]>=2.1.10",
     "starlette>=1.10.0",
-    "uvicorn>=0.56.0",
+    "uvicorn>=0.57.0",
     "uvloop>=0.24.0; sys_platform == 'linux'",
 ]
 
@@ -30,7 +30,7 @@ dev = [
     "prek>=0.6.1",
     "pytest>=9.2.0",
     "trustme>=1.2.1",
-    "ty>=1.3.0",
+    "ty>=1.4.0",
     "zensical>=0.1.6",
 ]
 
